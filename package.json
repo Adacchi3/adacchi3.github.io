@@ -2,7 +2,7 @@
   "name": "adacchi3.github.io",
   "version": "0.0.0",
   "main": "index.js",
-  "author": "Adacchi3 <adachi.prog@gmail.com>",
+  "author": "Adacchi3",
   "license": "MIT",
   "private": true,
   "scripts": {
