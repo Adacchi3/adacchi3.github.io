@@ -15,7 +15,7 @@
     "generate": "graphql-codegen --config codegen.yml"
   },
   "dependencies": {
-    "@apollo/client": "4.3.9",
+    "@apollo/client": "4.3.11",
     "@headlessui/react": "2.2.10",
     "@heroicons/react": "2.2.0",
     "date-fns": "4.4.0",
@@ -29,18 +29,18 @@
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@graphql-codegen/cli": "8.0.0",
     "@graphql-codegen/introspection": "7.0.0",
     "@graphql-codegen/typed-document-node": "8.0.0",
-    "@graphql-codegen/typescript-operations": "7.0.4",
+    "@graphql-codegen/typescript-operations": "7.0.5",
     "@tailwindcss/postcss": "4.3.5",
     "@types/react": "19",
     "@types/react-gtm-module": "2.0.4",
-    "cssnano": "10.0.2",
+    "cssnano": "10.1.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "serve": "14.2.8",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
